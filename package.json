@@ -1,0 +1,53 @@
+{
+  "name": "quicksale-backend",
+  "version": "1.0.0",
+  "description": "QuickSale Flash Sale Backend System",
+  "keywords": [
+    "mern",
+    "microservices",
+    "kafka",
+    "websocket"
+  ],
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "docker-compose up --build",
+    "down": "docker-compose down",
+    "logs": "docker-compose logs -f"
+  },
+  "dependencies": {
+    "axios": "latest",
+    "bcryptjs": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "config": "^4.1.1",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "http": "latest",
+    "http-proxy": "latest",
+    "jsonwebtoken": "^9.0.2",
+    "kafkajs": "latest",
+    "lucide-react": "^0.454.0",
+    "mongoose": "latest",
+    "next": "16.0.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "redis": "latest",
+    "socket.io": "latest",
+    "socket.io-client": "latest",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7",
+    "tw-animate-css": "latest",
+    "uuid": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "postcss": "^8.5",
+    "tailwindcss": "4.1.15",
+    "typescript": "^5"
+  }
+}
